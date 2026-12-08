@@ -44,7 +44,6 @@ print(iter(iterator) is iterator)
 print(next(iterator))
 print(next(iterator))
 print(next(iterator))
-# next(iterator)  # StopIteration
 ```
 
 ### Эксперимент B. Функция consume
@@ -123,7 +122,6 @@ Zip: [(2, 'x'), (5, 'y')]
 
 ```python
 def __iter__(self) -> StepRangeIterator:
-    """Create an independent iterator."""
     return StepRangeIterator(self.start, self.stop, self.step)
 ```
 
@@ -295,7 +293,6 @@ if self.attempt <= 0 or not 0 <= self.score <= 100:
 ```python
 @property
 def submissions(self) -> tuple[Submission, ...]:
-    """Return a read-only snapshot."""
     return tuple(self._submissions)
 ```
 
@@ -382,7 +379,6 @@ classDiagram
 
 ```python
 def render_timeline(events: Iterable[CourseEvent]) -> str:
-    """Render events using their common interface."""
     return '\n'.join(f'{e.created_at.isoformat()} | {e.describe()}' for e in events)
 ```
 
