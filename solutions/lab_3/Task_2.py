@@ -91,7 +91,7 @@ def comparison_table(sizes=(10, 100, 1000)) -> list[tuple]:
     for n in sizes:
         data = random.Random(2026).sample(range(1, 10 * n), n)
         ordered, _ = selection_sort(data)
-        absent = 0                                   # такого числа в наборе нет
+        absent = 0
         lin_worst = linear_search(data, absent)[1]
         bin_worst = binary_search(ordered, absent)[1]
         lin_avg = sum_of(linear_search(data, x)[1] for x in data) / n
