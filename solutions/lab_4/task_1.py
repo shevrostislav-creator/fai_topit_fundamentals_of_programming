@@ -1,6 +1,6 @@
 from task_2 import StepRange
 
-p
+
 def consume(iterable) -> list:
     result = []
     iterator = iter(iterable)
